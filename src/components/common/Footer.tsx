@@ -41,6 +41,11 @@ export const Footer: React.FC = () => {
                   <span>↳ Period Health &amp; Cycle Wellness</span>
                 </Link>
               </li>
+              <li className="pl-3">
+                <Link to="/womens-health/period-health-cycle-wellness/7-common-period-symptoms-every-woman-should-know" className="text-[11px] text-brand-lightPrimary dark:text-brand-darkPrimary hover:underline transition-colors flex items-center gap-1">
+                  <span>• 7 Common Period Symptoms 💗</span>
+                </Link>
+              </li>
               <li>
                 <Link to="/womens-health/why-am-i-gaining-weight-even-when-i-eat-less" className="text-xs text-brand-lightPrimary dark:text-brand-darkPrimary hover:underline transition-colors flex items-center gap-1">
                   <span>↳ Why Am I Gaining Weight Eating Less?</span>

@@ -128,7 +128,7 @@ export const WhyGainingWeightEatingLessPage: React.FC = () => {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
           <Breadcrumbs
             items={[
-              { label: "Women's Health", path: '/womens-health' },
+              { label: 'Weight Loss', path: '/weight-loss' },
               { label: 'Why Am I Gaining Weight Eating Less?' }
             ]}
           />
@@ -202,10 +202,10 @@ export const WhyGainingWeightEatingLessPage: React.FC = () => {
               Visual roadmap: Hormonal shifts, muscle preservation, metabolism, cortisol, sleep disruption, and actionable weight management habits.
             </p>
             <Link
-              to="/womens-health"
+              to="/weight-loss"
               className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-brand-lightPrimary text-white hover:bg-brand-lightSecondary text-xs font-bold tracking-wide transition-all shadow-sm shrink-0 mt-3 sm:mt-0"
             >
-              <span>Explore Women&apos;s Health</span>
+              <span>Explore Weight Loss</span>
               <ArrowRight className="w-3.5 h-3.5" />
             </Link>
           </div>
@@ -501,25 +501,25 @@ export const WhyGainingWeightEatingLessPage: React.FC = () => {
           </div>
         </section>
 
-        {/* Explore More in Women's Health */}
+        {/* Explore More in Weight Loss */}
         <section className="pt-4">
           <div className="p-6 sm:p-8 rounded-3xl bg-brand-sage-50/80 dark:bg-brand-darkBgSecondary border border-brand-sage-200/80 dark:border-brand-sage-800 flex flex-col sm:flex-row items-center justify-between gap-4">
             <div className="space-y-1 text-center sm:text-left">
               <span className="text-xs font-bold uppercase tracking-wider text-brand-lightPrimary dark:text-brand-darkPrimary">
-                Evidence-Informed Pillar
+                Metabolic Health Pillar
               </span>
               <h4 className="font-serif text-lg sm:text-xl font-bold text-brand-lightText dark:text-brand-darkText">
-                Explore More in Women&apos;s Health
+                Explore More in Weight Loss
               </h4>
               <p className="text-xs sm:text-sm text-brand-lightText/70 dark:text-brand-darkMuted">
-                Discover hormonal synchronization, bone density nutrition, cycle tracking, and stress resilience.
+                Discover metabolic preservation, insulin stability, sustainable habits, and healthy body composition.
               </p>
             </div>
             <Link
-              to="/womens-health"
+              to="/weight-loss"
               className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-brand-lightPrimary text-white hover:bg-brand-lightSecondary text-xs sm:text-sm font-bold tracking-wide transition-colors shrink-0 shadow-sm"
             >
-              <span>Back to Women&apos;s Health</span>
+              <span>Back to Weight Loss Hub</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
           </div>

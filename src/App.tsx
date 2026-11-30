@@ -73,6 +73,10 @@ export const App: React.FC = () => {
                 element={<CategoryPage forcedSlug="weight-loss" />}
               />
               <Route
+                path="/weight-loss/why-am-i-gaining-weight-even-when-i-eat-less"
+                element={<WhyGainingWeightEatingLessPage />}
+              />
+              <Route
                 path="/nutrition"
                 element={<CategoryPage forcedSlug="nutrition" />}
               />

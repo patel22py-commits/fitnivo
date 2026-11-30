@@ -113,8 +113,8 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ forcedSlug }) => {
           <MedicalDisclaimer variant="compact" />
         )}
 
-        {/* Featured Women's Health In-Depth Article */}
-        {category.slug === 'womens-health' && (
+        {/* Featured Weight Loss In-Depth Article */}
+        {category.slug === 'weight-loss' && (
           <section className="rounded-3xl overflow-hidden bg-gradient-to-br from-brand-sage-50 via-white to-brand-sage-100/70 dark:from-brand-darkBgSecondary dark:via-brand-darkCard dark:to-brand-darkBg border-2 border-brand-lightPrimary/20 dark:border-brand-darkPrimary/30 shadow-soft-lg p-6 sm:p-8">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center">
               <div className="lg:col-span-5 relative">
@@ -151,7 +151,7 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ forcedSlug }) => {
 
                 <div className="pt-2 flex flex-wrap items-center gap-3">
                   <Link
-                    to="/womens-health/why-am-i-gaining-weight-even-when-i-eat-less"
+                    to="/weight-loss/why-am-i-gaining-weight-even-when-i-eat-less"
                     className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-brand-lightPrimary text-white hover:bg-brand-lightSecondary text-xs sm:text-sm font-bold tracking-wide transition-all shadow-soft hover:shadow-soft-lg"
                   >
                     <span>Read Full 7-Reason Guide</span>

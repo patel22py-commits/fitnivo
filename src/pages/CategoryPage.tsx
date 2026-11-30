@@ -54,7 +54,16 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ forcedSlug }) => {
       {/* Category Banner */}
       <section className="relative overflow-hidden bg-brand-sage-50/80 dark:bg-brand-darkBgSecondary py-10 sm:py-16 md:py-20 border-b border-brand-sage-200/80 dark:border-brand-sage-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <Breadcrumbs items={[{ label: category.name }]} />
+          <Breadcrumbs
+            items={
+              category.slug === 'period-health-cycle-wellness'
+                ? [
+                    { label: "Women's Health", path: '/womens-health' },
+                    { label: category.name }
+                  ]
+                : [{ label: category.name }]
+            }
+          />
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center pt-3 sm:pt-6">
             <div className="lg:col-span-8 space-y-4 text-center sm:text-left">
@@ -100,7 +109,7 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ forcedSlug }) => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 sm:pt-12 space-y-12 sm:space-y-16">
         
         {/* Medical disclaimer note for health & weight management categories */}
-        {(category.slug === 'womens-health' || category.slug === 'weight-loss') && (
+        {(category.slug === 'womens-health' || category.slug === 'weight-loss' || category.slug === 'period-health-cycle-wellness') && (
           <MedicalDisclaimer variant="compact" />
         )}
 

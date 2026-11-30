@@ -40,6 +40,14 @@ export const App: React.FC = () => {
                 element={<CategoryPage forcedSlug="womens-health" />}
               />
               <Route
+                path="/womens-health/period-health-cycle-wellness"
+                element={<CategoryPage forcedSlug="period-health-cycle-wellness" />}
+              />
+              <Route
+                path="/period-health-cycle-wellness"
+                element={<CategoryPage forcedSlug="period-health-cycle-wellness" />}
+              />
+              <Route
                 path="/womens-health/why-am-i-gaining-weight-even-when-i-eat-less"
                 element={<WhyGainingWeightEatingLessPage />}
               />

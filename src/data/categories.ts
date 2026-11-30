@@ -597,6 +597,92 @@ export const CATEGORIES: CategoryDetail[] = [
       { question: 'Does rosemary oil really work for thinning hair?', answer: 'Yes. Peer-reviewed clinical research has shown that rosemary oil applied consistently to the scalp stimulates microcapillary circulation and inhibits 5-alpha reductase, performing comparably to standard commercial options without scalp irritation.' },
       { question: 'Why is my hair shedding excessively several months after stress or illness?', answer: 'This condition is called Telogen Effluvium. A significant physical or emotional stressor causes up to 30% of growing hairs to prematurely enter the resting (telogen) phase. Because this phase lasts about 90 days, shedding peaks 2 to 4 months later. It is almost always temporary and self-resolving with balanced nutrition.' }
     ]
+  },
+  {
+    id: 'period-health-cycle-wellness',
+    name: 'Period Health & Cycle Wellness',
+    slug: 'period-health-cycle-wellness',
+    description: 'Evidence-based guidance on menstrual cycle phases, natural cramp relief, hormone balance, luteal phase self-care, and cycle syncing for sustained daily vitality.',
+    tagline: 'Honoring your biological rhythm and empowering your cycle through gentle, science-backed care.',
+    image: 'https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1200&q=80',
+    badge: 'Cycle Harmony & Hormonal Balance',
+    pillarsCount: 4,
+    takeaways: [
+      'The menstrual cycle is recognized by physicians as a fifth vital sign of overall systemic female health.',
+      'A normal cycle length typically ranges from 24 to 38 days, divided into four distinct biological phases.',
+      'Prostaglandin overproduction is the primary chemical driver of menstrual cramping; anti-inflammatory nutrition helps calm uterine contractions.',
+      'Tracking cycle biomarkers (basal temperature, cervical mucus, mood patterns) reveals vital clues about ovulation and hormone health.'
+    ],
+    pillars: [
+      {
+        id: 'four-phases-literacy',
+        title: 'Mastering the 4 Biological Phases',
+        subtitle: 'Menstrual, Follicular, Ovulatory, and Luteal understanding',
+        badge: 'Cycle Physiology',
+        summary: 'Your body shifts through four distinct hormonal seasons each month. Estrogen rises during the follicular phase to foster creativity and physical stamina, peaks at ovulation, and yields to calming progesterone in the luteal phase.',
+        actionSteps: [
+          'Track your cycle day (Day 1 is your first day of full menstrual flow).',
+          'Align demanding projects and intense workouts with your rising-estrogen follicular phase.',
+          'Schedule grounding self-care and gentle movement during your premenstrual luteal phase.'
+        ],
+        scientificRationale: 'Fluctuating levels of 17β-estradiol and progesterone modulate neurochemistry, resting body temperature, insulin sensitivity, and basal metabolic rate.',
+        proTip: 'Never judge your energy on Day 26 by your Day 10 standards—your neurochemistry is naturally wired for quiet introspection before your period.'
+      },
+      {
+        id: 'cramp-inflammation-relief',
+        title: 'Natural Menstrual Cramp & PMS Relief',
+        subtitle: 'Calming prostaglandins and uterine muscular spasms',
+        badge: 'Pain Management',
+        summary: 'Dysmenorrhea (period cramps) occurs when the uterine lining releases inflammatory prostaglandins, causing rhythmic muscle contractions and localized oxygen deprivation. Targeted minerals and botanical polyphenols soothe the myometrium.',
+        actionSteps: [
+          'Supplement with 300 mg of bioavailable magnesium glycinate daily to relax smooth muscle tissue.',
+          'Apply continuous warm heat therapy (104°F / 40°C) to the lower pelvis to increase microvascular blood flow.',
+          'Incorporate ginger tea and omega-3 fatty acids 3–5 days prior to bleeding to inhibit inflammatory COX-2 enzymes.'
+        ],
+        scientificRationale: 'Randomized controlled trials demonstrate that dietary ginger powder and magnesium exhibit efficacy comparable to mild NSAIDs in reducing primary dysmenorrhea severity.',
+        proTip: 'Drink steeped fresh ginger and turmeric root with a dash of black pepper starting 48 hours before your expected bleed for proactive relief.'
+      },
+      {
+        id: 'cycle-syncing-nutrition-movement',
+        title: 'Cycle Syncing: Nutrition & Movement',
+        subtitle: 'Fueling and moving in sync with female hormonal shifts',
+        badge: 'Holistic Lifestyle',
+        summary: 'Rather than forcing an unvarying daily routine, cycle syncing adapts your food choices and physical exercise to your changing metabolic requirements. The late luteal phase demands more complex carbohydrates as basal metabolic rate climbs.',
+        actionSteps: [
+          'Follicular & Ovulation: Enjoy fermented foods, lean proteins, vibrant salads, and high-intensity interval or strength workouts.',
+          'Luteal & Menstrual: Prioritize slow-digesting complex carbs (sweet potatoes, oats, root vegetables), warm bone broths, and restorative yoga or walking.',
+          'Support liver estrogen detoxification with cruciferous vegetables rich in indole-3-carbinol.'
+        ],
+        scientificRationale: 'Resting energy expenditure increases by 100 to 300 kcal per day during the luteal phase due to progesterone-induced thermogenesis.',
+        proTip: 'Cravings for starchy comfort foods in the late luteal phase are a genuine metabolic signal—satisfy them with roasted squash, cinnamon oats, or dark chocolate.'
+      },
+      {
+        id: 'red-flags-medical-advocacy',
+        title: 'Cycle Red Flags & Clinical Advocacy',
+        subtitle: 'Knowing what is normal vs. when to see your gynecologist',
+        badge: 'Medical Guidance',
+        summary: 'While mild discomfort is common, debilitating menstrual pain, extremely heavy bleeding, or irregular cycles are not things you just have to live with. Early screening detects underlying endometriosis, adenomyosis, fibroids, or PCOS.',
+        actionSteps: [
+          'Monitor flow volume: soaking through one or more pads or tampons every hour for consecutive hours warrants evaluation.',
+          'Seek care if period pain does not respond to over-the-counter pain relievers or forces you to miss work or school.',
+          'Keep a 3-month symptom journal documenting pain severity (1–10 scale), clot sizes, and cycle lengths to share with your physician.'
+        ],
+        scientificRationale: 'Severe dysmenorrhea is the cardinal symptom of endometriosis, a condition affecting approximately 10% of reproductive-age women with an average diagnostic delay of 7–10 years.',
+        proTip: 'If a doctor dismisses severe pelvic pain as "just part of being a woman," advocate for a second opinion with a gynecologist specializing in pelvic disorders.'
+      }
+    ],
+    dailyChecklist: [
+      { id: 'ph-1', title: 'Cycle phase check-in', timing: 'morning', target: 'Log cycle day & body sensations in your tracker', benefit: 'Mindful body literacy' },
+      { id: 'ph-2', title: 'Magnesium & hydration ritual', timing: 'morning', target: 'Electrolyte water + 300mg magnesium glycinate', benefit: 'Smooth muscle relaxation' },
+      { id: 'ph-3', title: 'Phase-matched movement', timing: 'afternoon', target: 'Cardio/weights in follicular; walking/yoga in luteal', benefit: 'Hormonal equilibrium' },
+      { id: 'ph-4', title: 'Pelvic warming & relaxation', timing: 'evening', target: 'Heating pad or warm herbal bath + legs-up-the-wall', benefit: 'Calms pelvic vasospasms' }
+    ],
+    faq: [
+      { question: 'What is considered a normal menstrual cycle length?', answer: 'A healthy adult menstrual cycle typically spans 24 to 38 days from the first day of one bleed to the first day of the next. Cycle-to-cycle variation of 2 to 7 days is considered biologically normal.' },
+      { question: 'How can I tell if my period pain is abnormal?', answer: 'Mild cramping that responds easily to heat or gentle remedies is common. However, pain that leaves you bedridden, causes vomiting or dizziness, radiates down your legs, or does not improve with standard pain medication is abnormal and should be evaluated by a healthcare professional.' },
+      { question: 'What is cycle syncing and does science support it?', answer: 'Cycle syncing is the practice of adjusting your nutrition, strength training, and work schedule around the four hormonal phases. Clinical endocrinology confirms that metabolic rate, insulin sensitivity, joint laxity, and neurotransmitters fluctuate across the cycle, making adaptable habits more sustainable.' },
+      { question: 'How long does the luteal phase typically last?', answer: 'A healthy luteal phase (from ovulation until menstruation) usually lasts between 11 and 16 days (averaging 14 days). A luteal phase shorter than 10 days may indicate inadequate progesterone production.' }
+    ]
   }
 ];
 

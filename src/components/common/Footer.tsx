@@ -46,6 +46,11 @@ export const Footer: React.FC = () => {
                   <span>• 7 Common Period Symptoms 💗</span>
                 </Link>
               </li>
+              <li className="pl-3">
+                <Link to="/womens-health/period-health-cycle-wellness/why-are-my-period-cramps-so-painful" className="text-[11px] text-brand-lightPrimary dark:text-brand-darkPrimary hover:underline transition-colors flex items-center gap-1">
+                  <span>• Why Are My Period Cramps So Painful?</span>
+                </Link>
+              </li>
               <li>
                 <Link to="/weight-loss" className="text-brand-lightText/80 dark:text-brand-darkMuted hover:text-brand-lightPrimary dark:hover:text-brand-darkPrimary transition-colors">
                   Weight Loss

@@ -140,6 +140,13 @@ export const Navbar: React.FC = () => {
                           <Sparkles className="w-3.5 h-3.5 text-brand-lightSecondary shrink-0 group-hover:scale-110 transition-transform" />
                           <span className="truncate">7 Common Period Symptoms 💗</span>
                         </Link>
+                        <Link
+                          to="/womens-health/period-health-cycle-wellness/why-are-my-period-cramps-so-painful"
+                          className="flex items-center gap-2 px-2.5 py-1.5 text-xs rounded-lg text-brand-lightPrimary dark:text-brand-darkPrimary hover:bg-white dark:hover:bg-brand-darkCard font-medium transition-all group"
+                        >
+                          <Sparkles className="w-3.5 h-3.5 text-brand-lightSecondary shrink-0 group-hover:scale-110 transition-transform" />
+                          <span className="truncate">Why Are My Period Cramps So Painful?</span>
+                        </Link>
                       </div>
                     </div>
                   </div>
@@ -396,6 +403,14 @@ export const Navbar: React.FC = () => {
                         >
                           <Sparkles className="w-3.5 h-3.5 shrink-0 text-brand-lightSecondary" />
                           <span className="truncate">7 Common Period Symptoms 💗</span>
+                        </Link>
+                        <Link
+                          to="/womens-health/period-health-cycle-wellness/why-are-my-period-cramps-so-painful"
+                          onClick={() => setMobileMenuOpen(false)}
+                          className="flex items-center gap-2 px-3 py-2 rounded-xl text-xs font-medium text-brand-lightPrimary dark:text-brand-darkPrimary bg-brand-lightPrimary/5 dark:bg-brand-darkPrimary/10 hover:bg-brand-lightPrimary/15 transition-colors"
+                        >
+                          <Sparkles className="w-3.5 h-3.5 shrink-0 text-brand-lightSecondary" />
+                          <span className="truncate">Why Are My Period Cramps So Painful?</span>
                         </Link>
                       </div>
                     )}

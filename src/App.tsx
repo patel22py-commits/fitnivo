@@ -20,6 +20,7 @@ import { SharkCryoGlowReviewPage } from './pages/SharkCryoGlowReviewPage';
 import { UlikeAir10ReviewPage } from './pages/UlikeAir10ReviewPage';
 import { WhyGainingWeightEatingLessPage } from './pages/WhyGainingWeightEatingLessPage';
 import { CommonPeriodSymptomsPage } from './pages/CommonPeriodSymptomsPage';
+import { PainfulPeriodCrampsPage } from './pages/PainfulPeriodCrampsPage';
 
 export const App: React.FC = () => {
   return (
@@ -59,6 +60,18 @@ export const App: React.FC = () => {
               <Route
                 path="/7-common-period-symptoms-every-woman-should-know"
                 element={<CommonPeriodSymptomsPage />}
+              />
+              <Route
+                path="/womens-health/period-health-cycle-wellness/why-are-my-period-cramps-so-painful"
+                element={<PainfulPeriodCrampsPage />}
+              />
+              <Route
+                path="/period-health-cycle-wellness/why-are-my-period-cramps-so-painful"
+                element={<PainfulPeriodCrampsPage />}
+              />
+              <Route
+                path="/why-are-my-period-cramps-so-painful"
+                element={<PainfulPeriodCrampsPage />}
               />
               <Route
                 path="/womens-health/why-am-i-gaining-weight-even-when-i-eat-less"

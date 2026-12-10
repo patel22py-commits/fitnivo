@@ -61,6 +61,11 @@ export const Footer: React.FC = () => {
                   <span>• Why Do Women Experience Brain Fog?</span>
                 </Link>
               </li>
+              <li className="pl-3">
+                <Link to="/womens-health/brain-nutrition-wellness/brain-health-mental-clarity" className="text-[11px] text-brand-lightPrimary dark:text-brand-darkPrimary hover:underline transition-colors flex items-center gap-1">
+                  <span>• Brain Health &amp; Mental Clarity</span>
+                </Link>
+              </li>
               <li>
                 <Link to="/weight-loss" className="text-brand-lightText/80 dark:text-brand-darkMuted hover:text-brand-lightPrimary dark:hover:text-brand-darkPrimary transition-colors">
                   Weight Loss

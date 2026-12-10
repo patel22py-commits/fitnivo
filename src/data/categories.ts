@@ -683,6 +683,92 @@ export const CATEGORIES: CategoryDetail[] = [
       { question: 'What is cycle syncing and does science support it?', answer: 'Cycle syncing is the practice of adjusting your nutrition, strength training, and work schedule around the four hormonal phases. Clinical endocrinology confirms that metabolic rate, insulin sensitivity, joint laxity, and neurotransmitters fluctuate across the cycle, making adaptable habits more sustainable.' },
       { question: 'How long does the luteal phase typically last?', answer: 'A healthy luteal phase (from ovulation until menstruation) usually lasts between 11 and 16 days (averaging 14 days). A luteal phase shorter than 10 days may indicate inadequate progesterone production.' }
     ]
+  },
+  {
+    id: 'brain-nutrition-wellness',
+    name: 'Brain Nutrition & Wellness',
+    slug: 'brain-nutrition-wellness',
+    description: 'Evidence-informed nutrition, cognitive resilience, neuroprotective micronutrients, gut-brain harmony, and daily mental clarity practices tailored for women.',
+    tagline: 'Nourishing focus, memory, mood resilience, and lifelong cognitive vitality.',
+    image: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1200&q=80',
+    badge: 'Cognitive Clarity & Neuro-Nutrition',
+    pillarsCount: 4,
+    takeaways: [
+      'Your brain consumes roughly 20% of daily resting energy despite making up only about 2% of total body weight.',
+      'Essential omega-3 fatty acids (especially DHA and EPA) form critical structural components of neuronal cell membranes.',
+      'B-vitamins (B6, B12, folate), choline, iron, and magnesium play vital roles in neurotransmitter synthesis and mental stamina.',
+      'The gut-brain axis links microbiome diversity directly to mood regulation, stress resilience, and cognitive sharpness.'
+    ],
+    pillars: [
+      {
+        id: 'neuroprotective-fats-omega3',
+        title: 'Essential Fats & Neuronal Membrane Health',
+        subtitle: 'Fueling focus, memory, and synaptic communication with DHA & EPA',
+        badge: 'Brain Architecture',
+        summary: 'Approximately 60% of the dry weight of the human brain consists of lipids. Long-chain omega-3 fatty acids like DHA maintain cell membrane fluidity, allowing neurotransmitters and receptor signals to communicate efficiently across synapses.',
+        actionSteps: [
+          'Include wild-caught fatty fish (salmon, sardines, mackerel) 2 to 3 times per week, or consider algae-based DHA/EPA.',
+          'Add polyphenol-rich extra virgin olive oil, walnuts, chia seeds, and flaxseeds to daily meals.',
+          'Minimize oxidized seed oils and ultra-processed trans fats that promote neuroinflammation.'
+        ],
+        scientificRationale: 'Docosahexaenoic acid (DHA) concentrates heavily in cerebral gray matter and retinal tissue, supporting synaptic plasticity and balanced inflammatory signaling.',
+        proTip: 'Pair fat-soluble antioxidants like vitamin E (almonds, sunflower seeds) with omega-3 rich foods to protect delicate fatty acids from oxidation.'
+      },
+      {
+        id: 'micronutrients-brain-energy',
+        title: 'Key Micronutrients for Mental Clarity & Mood',
+        subtitle: 'Addressing hidden female nutrient gaps behind brain fog and fatigue',
+        badge: 'Micronutrient Science',
+        summary: 'Persistent brain fog, afternoon sluggishness, and poor concentration in women frequently trace back to subtle deficiencies in iron (ferritin), vitamin B12, folate, vitamin D, magnesium, and choline rather than lack of willpower.',
+        actionSteps: [
+          'Include choline-rich whole foods such as pasture-raised eggs to support acetylcholine memory pathways.',
+          'Pair plant-based iron (lentils, spinach, pumpkin seeds) with vitamin C (citrus, bell peppers) to boost absorption.',
+          'Prioritize magnesium-rich leafy greens, cacao, and legumes to support calm neural signaling.'
+        ],
+        scientificRationale: 'Iron is a mandatory cofactor for tyrosine hydroxylase and tryptophan hydroxylase—enzymes that convert amino acids into dopamine and serotonin.',
+        proTip: 'If you experience recurring brain fog alongside fatigue, ask your healthcare provider to check Serum Ferritin, Vitamin B12, Folate, and Vitamin D3.'
+      },
+      {
+        id: 'gut-brain-axis-polyphenols',
+        title: 'The Gut-Brain Axis & Antioxidant Defense',
+        subtitle: 'Connecting microbiome diversity and colorful polyphenols to emotional steadiness',
+        badge: 'Gut-Brain Harmony',
+        summary: 'Your enteric nervous system communicates continuously with the brain via the vagus nerve. A fiber-diverse, polyphenol-rich diet feeds beneficial microbes that synthesize neuroactive short-chain fatty acids and calm systemic inflammation.',
+        actionSteps: [
+          'Eat a daily serving of berries (blueberries, blackberries) rich in brain-protective anthocyanins.',
+          'Incorporate fermented foods like plain kefir, unsweetened yogurt, sauerkraut, or kimchi several times weekly.',
+          'Aim for 30+ different plant foods per week (herbs, spices, seeds, vegetables) to diversify gut flora.'
+        ],
+        scientificRationale: 'Anthocyanins cross the blood-brain barrier and localize in regions associated with learning and memory, helping attenuate oxidative stress.',
+        proTip: 'Add fresh rosemary, turmeric with black pepper, and dark cacao (70%+) to daily meals for an effortless cognitive polyphenol upgrade.'
+      },
+      {
+        id: 'sleep-glymphatic-stress-reset',
+        title: 'Sleep Architecture, Hydration & Stress Recovery',
+        subtitle: 'Protecting overnight cellular cleanup and daytime mental stamina',
+        badge: 'Cognitive Recovery',
+        summary: 'Even mild dehydration (1–2%) measurably impairs working memory and mood. Meanwhile, deep slow-wave sleep activates the brain’s glymphatic system—a nightly cleansing cycle that clears metabolic byproducts accumulated during waking hours.',
+        actionSteps: [
+          'Start the morning with 16 oz of water and minerals before coffee to rehydrate brain tissue.',
+          'Protect 7–9 hours of consistent, cool, dark sleep for optimal glymphatic clearance.',
+          'Take brief 5-minute midday daylight and breathing breaks to reset prefrontal cortex attention.'
+        ],
+        scientificRationale: 'During deep non-REM sleep, interstitial space in brain tissue expands, accelerating cerebrospinal fluid exchange and clearance of metabolic waste.',
+        proTip: 'Front-load hydration earlier in the day and pause caffeine 8–10 hours before bedtime so deep restorative sleep remains uninterrupted.'
+      }
+    ],
+    dailyChecklist: [
+      { id: 'bn-1', title: 'Morning hydration & mineral start', timing: 'morning', target: '16 oz water before caffeine', benefit: 'Supports neural alertness' },
+      { id: 'bn-2', title: 'Protein + choline brain breakfast', timing: 'morning', target: 'Eggs, Greek yogurt, or chia-walnut bowl', benefit: 'Steady neurotransmitter fuel' },
+      { id: 'bn-3', title: 'Polyphenol & omega-3 lunch/snack', timing: 'afternoon', target: 'Berries, leafy greens, walnuts, or salmon', benefit: 'Antioxidant neuroprotection' },
+      { id: 'bn-4', title: 'Digital sunset & restorative sleep', timing: 'evening', target: 'Screens off 45 mins before 7–9 hr sleep', benefit: 'Glymphatic brain recovery' }
+    ],
+    faq: [
+      { question: 'What foods are best for supporting focus and memory?', answer: 'Fatty fish rich in DHA/EPA (salmon, sardines), blueberries, dark leafy greens, walnuts, pasture-raised eggs (choline), extra virgin olive oil, and fermented foods consistently show the strongest evidence for cognitive support.' },
+      { question: 'Why do women often experience "brain fog" during hormonal shifts?', answer: 'Fluctuations in estrogen and progesterone—across the menstrual cycle, postpartum, or perimenopause—affect brain glucose metabolism, sleep quality, and neurotransmitters. Low iron stores (ferritin) and thyroid imbalances can also amplify brain fog.' },
+      { question: 'Can dehydration really affect mood and concentration?', answer: 'Yes. Research shows that even mild dehydration (around 1–2% body water loss) can increase perceived task difficulty, trigger headaches, reduce working memory, and worsen fatigue and irritability.' },
+      { question: 'Should I take brain supplements or focus on whole foods first?', answer: 'A nutrient-dense whole-food foundation comes first. Targeted supplements (such as omega-3 DHA/EPA, vitamin D3, B12, magnesium, or iron) are most effective when guided by bloodwork and your healthcare professional.' }
+    ]
   }
 ];
 

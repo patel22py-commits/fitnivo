@@ -148,6 +148,22 @@ export const Navbar: React.FC = () => {
                           <span className="truncate">Why Are My Period Cramps So Painful?</span>
                         </Link>
                       </div>
+
+                      {/* Brain Nutrition & Wellness Submenu */}
+                      <div className="rounded-xl bg-brand-sage-50/80 dark:bg-brand-darkBgSecondary/60 p-1.5 space-y-1 border border-brand-sage-200/50 dark:border-brand-sage-800/60">
+                        <Link
+                          to="/womens-health/brain-nutrition-wellness"
+                          className="flex items-center justify-between px-2.5 py-1.5 text-xs sm:text-sm font-semibold rounded-lg text-brand-lightText dark:text-brand-darkText hover:text-brand-lightPrimary dark:hover:text-brand-darkPrimary transition-colors"
+                        >
+                          <span className="flex items-center gap-1.5">
+                            <Heart className="w-3.5 h-3.5 text-brand-lightPrimary fill-current shrink-0" />
+                            <span>Brain Nutrition &amp; Wellness</span>
+                          </span>
+                          <span className="text-[10px] font-bold uppercase tracking-wider px-1.5 py-0.5 rounded bg-brand-lightPrimary/10 text-brand-lightPrimary dark:text-brand-darkPrimary">
+                            Guide
+                          </span>
+                        </Link>
+                      </div>
                     </div>
                   </div>
                 )}
@@ -411,6 +427,19 @@ export const Navbar: React.FC = () => {
                         >
                           <Sparkles className="w-3.5 h-3.5 shrink-0 text-brand-lightSecondary" />
                           <span className="truncate">Why Are My Period Cramps So Painful?</span>
+                        </Link>
+                        <Link
+                          to="/womens-health/brain-nutrition-wellness"
+                          onClick={() => setMobileMenuOpen(false)}
+                          className="flex items-center justify-between px-3 py-2 rounded-xl text-xs font-semibold text-brand-lightPrimary dark:text-brand-darkPrimary bg-brand-lightPrimary/10 dark:bg-brand-darkPrimary/15 hover:bg-brand-lightPrimary/20 transition-colors"
+                        >
+                          <span className="flex items-center gap-1.5">
+                            <Heart className="w-3.5 h-3.5 fill-current shrink-0" />
+                            <span>Brain Nutrition &amp; Wellness</span>
+                          </span>
+                          <span className="text-[9px] font-bold uppercase tracking-wider px-1.5 py-0.5 rounded bg-brand-lightPrimary text-white">
+                            Guide
+                          </span>
                         </Link>
                       </div>
                     )}

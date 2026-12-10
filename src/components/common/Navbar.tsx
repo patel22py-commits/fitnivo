@@ -163,6 +163,13 @@ export const Navbar: React.FC = () => {
                             Guide
                           </span>
                         </Link>
+                        <Link
+                          to="/womens-health/brain-nutrition-wellness/why-do-women-experience-brain-fog"
+                          className="flex items-center gap-2 px-2.5 py-1.5 text-xs rounded-lg text-brand-lightPrimary dark:text-brand-darkPrimary hover:bg-white dark:hover:bg-brand-darkCard font-medium transition-all group"
+                        >
+                          <Sparkles className="w-3.5 h-3.5 text-brand-lightSecondary shrink-0 group-hover:scale-110 transition-transform" />
+                          <span className="truncate">Why Do Women Experience Brain Fog?</span>
+                        </Link>
                       </div>
                     </div>
                   </div>
@@ -440,6 +447,14 @@ export const Navbar: React.FC = () => {
                           <span className="text-[9px] font-bold uppercase tracking-wider px-1.5 py-0.5 rounded bg-brand-lightPrimary text-white">
                             Guide
                           </span>
+                        </Link>
+                        <Link
+                          to="/womens-health/brain-nutrition-wellness/why-do-women-experience-brain-fog"
+                          onClick={() => setMobileMenuOpen(false)}
+                          className="flex items-center gap-2 px-3 py-2 rounded-xl text-xs font-medium text-brand-lightPrimary dark:text-brand-darkPrimary bg-brand-lightPrimary/5 dark:bg-brand-darkPrimary/10 hover:bg-brand-lightPrimary/15 transition-colors"
+                        >
+                          <Sparkles className="w-3.5 h-3.5 shrink-0 text-brand-lightSecondary" />
+                          <span className="truncate">Why Do Women Experience Brain Fog?</span>
                         </Link>
                       </div>
                     )}

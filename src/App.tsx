@@ -21,6 +21,7 @@ import { UlikeAir10ReviewPage } from './pages/UlikeAir10ReviewPage';
 import { WhyGainingWeightEatingLessPage } from './pages/WhyGainingWeightEatingLessPage';
 import { CommonPeriodSymptomsPage } from './pages/CommonPeriodSymptomsPage';
 import { PainfulPeriodCrampsPage } from './pages/PainfulPeriodCrampsPage';
+import { WomenBrainFogPage } from './pages/WomenBrainFogPage';
 
 export const App: React.FC = () => {
   return (
@@ -80,6 +81,18 @@ export const App: React.FC = () => {
               <Route
                 path="/brain-nutrition-wellness"
                 element={<CategoryPage forcedSlug="brain-nutrition-wellness" />}
+              />
+              <Route
+                path="/womens-health/brain-nutrition-wellness/why-do-women-experience-brain-fog"
+                element={<WomenBrainFogPage />}
+              />
+              <Route
+                path="/brain-nutrition-wellness/why-do-women-experience-brain-fog"
+                element={<WomenBrainFogPage />}
+              />
+              <Route
+                path="/why-do-women-experience-brain-fog"
+                element={<WomenBrainFogPage />}
               />
               <Route
                 path="/womens-health/why-am-i-gaining-weight-even-when-i-eat-less"

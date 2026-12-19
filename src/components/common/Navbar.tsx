@@ -299,6 +299,13 @@ export const Navbar: React.FC = () => {
                           <Sparkles className="w-3.5 h-3.5 text-brand-lightSecondary shrink-0 group-hover:scale-110 transition-transform" />
                           <span className="truncate">Ulike Air 10 IPL Review 2026</span>
                         </Link>
+                        <Link
+                          to="/beauty/beauty-wellness-favorites"
+                          className="flex items-center gap-2 px-2.5 py-1.5 text-xs rounded-lg text-brand-lightPrimary dark:text-brand-darkPrimary hover:bg-white dark:hover:bg-brand-darkCard font-medium transition-all group"
+                        >
+                          <Sparkles className="w-3.5 h-3.5 text-brand-lightSecondary shrink-0 group-hover:scale-110 transition-transform" />
+                          <span className="truncate">4 Beauty &amp; Wellness Finds</span>
+                        </Link>
                       </div>
 
                       {/* Hair Care Submenu & Review Blog */}
@@ -502,6 +509,14 @@ export const Navbar: React.FC = () => {
                         >
                           <Sparkles className="w-3.5 h-3.5 shrink-0" />
                           <span className="truncate">Ulike Air 10 IPL Review 2026</span>
+                        </Link>
+                        <Link
+                          to="/beauty/beauty-wellness-favorites"
+                          onClick={() => setMobileMenuOpen(false)}
+                          className="flex items-center gap-2 px-3 py-2 rounded-xl text-xs font-medium text-brand-lightPrimary dark:text-brand-darkPrimary bg-brand-lightPrimary/10 dark:bg-brand-darkPrimary/15 hover:bg-brand-lightPrimary/20 transition-colors"
+                        >
+                          <Sparkles className="w-3.5 h-3.5 shrink-0" />
+                          <span className="truncate">4 Beauty &amp; Wellness Finds</span>
                         </Link>
                       </div>
                     )}

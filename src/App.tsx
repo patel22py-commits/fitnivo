@@ -23,6 +23,7 @@ import { CommonPeriodSymptomsPage } from './pages/CommonPeriodSymptomsPage';
 import { PainfulPeriodCrampsPage } from './pages/PainfulPeriodCrampsPage';
 import { WomenBrainFogPage } from './pages/WomenBrainFogPage';
 import { BrainHealthMentalClarityPage } from './pages/BrainHealthMentalClarityPage';
+import { BeautyWellnessFavoritesPage } from './pages/BeautyWellnessFavoritesPage';
 
 export const App: React.FC = () => {
   return (
@@ -150,6 +151,18 @@ export const App: React.FC = () => {
               <Route
                 path="/ulike-air-10-review-2026"
                 element={<UlikeAir10ReviewPage />}
+              />
+              <Route
+                path="/beauty/beauty-wellness-favorites"
+                element={<BeautyWellnessFavoritesPage />}
+              />
+              <Route
+                path="/beauty-wellness-favorites"
+                element={<BeautyWellnessFavoritesPage />}
+              />
+              <Route
+                path="/4-beauty-and-wellness-finds-worth-exploring"
+                element={<BeautyWellnessFavoritesPage />}
               />
               <Route
                 path="/hair-care"

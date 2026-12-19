@@ -102,6 +102,11 @@ export const Footer: React.FC = () => {
                 </Link>
               </li>
               <li>
+                <Link to="/beauty/beauty-wellness-favorites" className="text-xs text-brand-lightPrimary dark:text-brand-darkPrimary hover:underline transition-colors flex items-center gap-1">
+                  <span>↳ 4 Beauty &amp; Wellness Finds</span>
+                </Link>
+              </li>
+              <li>
                 <Link to="/hair-care" className="text-brand-lightText/80 dark:text-brand-darkMuted hover:text-brand-lightPrimary dark:hover:text-brand-darkPrimary transition-colors">
                   Hair Care
                 </Link>
